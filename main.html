@@ -1,0 +1,55 @@
+<title>A YI RA</title>
+<meta name="claude:search" content="Portfolio d'A YI RA, création de sites web au Mali. Une porte en banco en 3D s'ouvre sur une cour où chaque porte mène à un site de démonstration. Offres et contact WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Work+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="site.css">
+<style>:root{--bg:#f4ead3;--fg:#1d140e;--card:#fffaf0;--line:#cdb98d;--acc:#e3a01b;--on:#1d140e;--ind:#1f2f66;--disp:'Bricolage Grotesque',system-ui,sans-serif;--r:6px;color-scheme:light}
+.bogo{height:34px;background:#1d140e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34' fill='none' stroke='%23f4ead3' stroke-width='2.5'%3E%3Cpath d='M0 4h68M0 30h68M2 24l8-13 8 13 8-13 8 13M44 11l14 13M58 11L44 24'/%3E%3C/svg%3E")}
+.ind{background:var(--ind);color:#fff}.ind .card,.ind input,.ind textarea{color:var(--fg)}
+.pas{counter-reset:p;list-style:none;padding:0}.pas li{counter-increment:p;display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}.pas li::before{content:counter(p);font:800 1.6rem var(--disp);color:var(--ind);min-width:1.2em}
+.marque{display:flex;gap:10px;align-items:center}
+</style>
+<script src="config.js"></script><script src="fx.js"></script>
+<section id="scene" class="scene3d" aria-label="Entrée A YI RA">
+<canvas id="c3d" aria-hidden="true"></canvas>
+<div class="ui" id="ui-intro"><h1><span data-nom>A YI RA</span><small data-slogan>Penser loin, bâtir grand.</small></h1><div class="bas"><button class="btn go" id="go">Pousser la porte</button><button class="lien" id="skip">Passer l'introduction</button></div></div>
+<div class="ui" id="ui-hub" hidden><div class="hubbar"><button class="fl" id="prec" aria-label="Porte précédente">←</button><div class="leg" aria-live="polite"><small id="num"></small><h2 id="nom"></h2><p id="desc"></p><a class="btn" id="entrer" href="#">Entrer</a><div class="pts" id="pts"></div></div><button class="fl" id="suiv" aria-label="Porte suivante">→</button></div>
+<button class="lien rev" id="revoir">↺ Revoir la porte</button><p class="cue">Glissez pour tourner la cour · touchez une porte</p></div>
+<div class="top"><span class="marque"><img src="logo.svg" alt="" width="40" height="41"><strong data-nom>A YI RA</strong></span><span class="tl"><a href="#offres">Offres</a><a href="#contact">Contact</a></span></div>
+<div class="fade" id="fade"></div>
+<div class="fb-head"><h1 data-nom>A YI RA</h1><p data-slogan></p><p>Choisissez une démonstration :</p></div>
+</section>
+<nav class="liste" id="liste" aria-label="Démonstrations"><a href="hotel.html" style="background:#1f5c46">Hôtel<small>Chambres et restaurant</small></a><a href="clinique.html" style="background:#0b7a75">Clinique<small>Rendez-vous en ligne</small></a><a href="ecole.html" style="background:#1d4ed8">École<small>Frais et pré-inscription</small></a><a href="boutique.html" style="background:#c2361f">Boutique<small>Catalogue et commande</small></a><a href="lycee.html" style="background:#182649">Lycée<small>Notes en ligne et admission</small></a><a href="services.html" style="background:#c25414">Services<small>Devis en direct</small></a><a href="mines.html" style="background:#5a4324">Mines<small>Carrières et fournisseurs</small></a></nav>
+<div class="bogo" aria-hidden="true"></div>
+<section class="ind"><div class="w"><h2>Ce que nous vous promettons</h2><div class="grid">
+<div class="card"><h3>Voir avant de payer</h3><p>Une première maquette gratuite, à votre nom.</p></div>
+<div class="card"><h3>Payer en deux fois</h3><p>50 % à la commande, 50 % avant la mise en ligne. Orange Money, Wave ou espèces.</p></div>
+<div class="card"><h3>Rester propriétaire</h3><p>Votre nom de domaine est enregistré à votre nom.</p></div>
+<div class="card"><h3>Ne pas rester seul</h3><p>Nous vous formons et nous répondons sur WhatsApp.</p></div>
+</div></div></section>
+<section id="offres"><div class="w"><h2>Nos offres</h2><div class="grid">
+<div class="card"><h3>Présence</h3><p class="prix">à partir de 75 000 FCFA</p><p>Une page : photos, localisation, bouton WhatsApp.</p></div>
+<div class="card"><h3>Vitrine</h3><p class="prix">à partir de 150 000 FCFA</p><p>Plusieurs pages pour présenter vos services et vos tarifs.</p></div>
+<div class="card"><h3>Sur mesure</h3><p class="prix">sur devis</p><p>Base de données : inscriptions, réservations, stock.</p></div>
+</div><p class="note">Domaine, hébergement et maintenance : à partir de 60 000 FCFA par an.</p></div></section>
+<section><div class="w"><h2>Du premier message à la mise en ligne</h2><ol class="pas"><li>Vous nous parlez de votre activité.</li><li>Nous vous montrons une maquette.</li><li>Vous validez le devis et versez l'avance.</li><li>Nous construisons le site avec vos textes et photos.</li><li>Vous réglez le solde et le site est mis en ligne.</li></ol></div></section>
+<section><div class="w"><h2>Vos questions</h2><details><summary>Je n'ai ni textes ni photos.</summary><p>Nous les préparons avec vous lors de la visite.</p></details><details><summary>Combien de temps faut-il ?</summary><p>Le délai est écrit sur le devis avant de commencer.</p></details><details><summary>Et après la mise en ligne ?</summary><p>Le forfait annuel couvre l'hébergement et les petites modifications.</p></details></div></section>
+<section id="contact" class="ind"><div class="w"><h2>Demandez votre maquette gratuite</h2>
+<form class="card" id="cf"><label>Votre nom<input id="n" required></label><label>Votre activité<input id="a" required placeholder="Ex. : école, boutique, clinique"></label><label>Votre besoin<textarea id="m" rows="3"></textarea></label><button class="btn">Préparer mon message</button><p id="res" aria-live="polite"></p></form>
+<p style="margin-top:18px">WhatsApp : <strong>+223 66 61 67 05</strong> · <strong>+223 73 91 98 41</strong></p>
+<div class="actions"><a class="btn" data-wa="Bonjour, je souhaite une maquette." data-n="0" href="#">Écrire au 66 61 67 05</a><a class="btn alt" data-wa="Bonjour, je souhaite une maquette." data-n="1" href="#">Écrire au 73 91 98 41</a></div></div></section>
+<div class="bogo" aria-hidden="true"></div>
+
+<footer><div class="w"><strong data-nom>A YI RA</strong><br><span data-slogan></span></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="a3d.js"></script><script src="accueil.js"></script>
+<script>
+(function(){
+var sc=$("#scene"),cv=$("#c3d");
+function fallback(){sc.classList.add("sans3d");document.body.style.overflow=""}
+var ITEMS=[{"k": "hotel", "nom": "Hôtel", "desc": "Chambres et restaurant", "color": "#1f5c46", "href": "hotel.html"}, {"k": "clinique", "nom": "Clinique", "desc": "Rendez-vous en ligne", "color": "#0b7a75", "href": "clinique.html"}, {"k": "ecole", "nom": "École", "desc": "Frais et pré-inscription", "color": "#1d4ed8", "href": "ecole.html"}, {"k": "boutique", "nom": "Boutique", "desc": "Catalogue et commande", "color": "#c2361f", "href": "boutique.html"}, {"k": "lycee", "nom": "Lycée", "desc": "Notes en ligne et admission", "color": "#182649", "href": "lycee.html"}, {"k": "services", "nom": "Services", "desc": "Devis en direct", "color": "#c25414", "href": "services.html"}, {"k": "mines", "nom": "Mines", "desc": "Carrières et fournisseurs", "color": "#5a4324", "href": "mines.html"}];
+var ui={intro:$("#ui-intro"),hub:$("#ui-hub"),go:$("#go"),skip:$("#skip"),revoir:$("#revoir"),prec:$("#prec"),suiv:$("#suiv"),entrer:$("#entrer"),num:$("#num"),nom:$("#nom"),desc:$("#desc"),pts:$("#pts"),fade:$("#fade")};
+var seen=false,idx=null;try{seen=!!sessionStorage.getItem("ayira-in")||location.hash==="#cour";var p=sessionStorage.getItem("ayira-porte");if(p!==null)idx=+p}catch(e){}
+if(!(window.A3D&&A3D.ok&&A3D.ok()&&A3D.home))fallback();
+else try{var st=A3D.home(cv,{items:ITEMS,ui:ui,start:seen,index:idx});st.onError=fallback}catch(e){console.error(e);fallback()}
+$("#cf").onsubmit=function(e){e.preventDefault();var a=document.createElement("a");a.className="btn";a.href=waLink("Bonjour, je suis "+$("#n").value+" ("+$("#a").value+"). "+$("#m").value);a.target="_blank";a.rel="noopener";a.textContent="Envoyer sur WhatsApp";$("#res").replaceChildren(a)};
+})();
+</script>
